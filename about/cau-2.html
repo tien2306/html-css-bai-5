@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 2</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .section {
+            background-color: #F9F9FF;
+            padding: 80px 0;
+            font-family: "Be Vietnam Pro", sans-serif;
+        }
+
+        .container {
+            width: 1180px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .container .title {
+            font-family: "Be Vietnam Pro", sans-serif;
+            font-size: 48px;
+            text-align: center;
+            font-weight: 700;
+            color: #192335;
+            margin-top: 0;
+        }
+
+        .list {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .item {
+            width: calc(25% - 60px/4);
+            margin-right: 20px;
+            padding: 15px;
+            background: #e0e0e0;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .item:nth-child(4) {
+            margin-right: 0;
+        }
+
+        .item .inner-image img {
+            width: 100%;
+            height: 150px;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        .item .inner-image:hover img {
+            border: 2px solid #2F57EF;
+        }
+
+        .item .inner-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .item .inner-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            border: 2px solid #2F57EF;
+            background-color: #fff;
+            padding: 15px;
+            margin-top: -35px;
+            margin-left: auto;
+            margin-right: auto;
+            position: relative;
+        }
+
+        .item .inner-title a {
+            color: black;
+            font-size: 25px;
+        }
+
+        .item .inner-title:hover a {
+            color: red;
+        }
+
+        .item .inner-button {
+            color: black;
+            font-size: 16px;
+            position: relative;
+            bottom: 8px;
+        }
+
+        .item .inner-button:hover {
+            color: red;
+            font-size: 16px;
+        }
+
+        .item .inner-button i {
+            margin-left: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Câu 2: Category (Danh sách danh mục)</h2>
+    <p><strong>Yêu cầu</strong>: Sử dụng HTML và CSS để dựng khối bên dưới.</p>
+    <div class="section">
+        <div class="container">
+            <h2 class="title">Danh sách danh mục</h2>
+            <div class="list">
+                <div class="item">
+                    <a href="#" class="inner-image">
+                        <img src="/front-end/BT/BT-4/images/image-1.jpg" alt="">
+                    </a>
+                    <div class="inner-icon">
+                        <img src="/front-end/BT/BT-4/images/web-design.png" alt="">
+                    </div>
+                    <h3 class="inner-title">
+                        <a href="#">Web Design</a>
+                    </h3>
+                    <a href="#" class="inner-button">
+                        35 khóa học<i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="item">
+                    <a href="#" class="inner-image">
+                        <img src="/front-end/BT/BT-4/images/image-2.jpg" alt="">
+                    </a>
+                    <div class="inner-icon">
+                        <img src="/front-end/BT/BT-4/images/design.png" alt="">
+                    </div>
+                    <h3 class="inner-title">
+                        <a href="#">Graphic Design</a>
+                    </h3>
+                    <a href="#" class="inner-button">
+                        35 khóa học<i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="item">
+                    <a href="#" class="inner-image">
+                        <img src="/front-end/BT/BT-4/images/image-3.jpg" alt="">
+                    </a>
+                    <div class="inner-icon">
+                        <img src="/front-end/BT/BT-4/images/personal.png" alt="">
+                    </div>
+                    <h3 class="inner-title">
+                        <a href="#">Development</a>
+                    </h3>
+                    <a href="#" class="inner-button">
+                        35 khóa học<i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="item">
+                    <a href="#" class="inner-image">
+                        <img src="/front-end/BT/BT-4/images/image-4.jpg" alt="">
+                    </a>
+                    <div class="inner-icon">
+                        <img src="/front-end/BT/BT-4/images/server.png" alt="">
+                    </div>
+                    <h3 class="inner-title">
+                        <a href="#">IT and Software</a>
+                    </h3>
+                    <a href="#" class="inner-button">
+                        35 khóa học<i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
